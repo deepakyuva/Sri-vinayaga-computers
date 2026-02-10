@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Vinayaga Computer Sales and Service | Professional IT Solutions - Perambalur</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-purple: #6C3BAD;
+            --dark-purple: #4A2772;
+            --light-purple: #8B5FD6;
+            --accent-purple: #9D7BC7;
+            --white: #FFFFFF;
+            --off-white: #F8F9FA;
+            --light-gray: #E9ECEF;
+            --medium-gray: #6C757D;
+            --dark-gray: #2C2C2C;
+            --text-dark: #1A1A1A;
+            --border-color: #E0E0E0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background-color: var(--white);
+            color: var(--text-dark);
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--white);
+            padding: 1.2rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        nav .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary-purple);
+            letter-spacing: -0.5px;
+        }
+
+        .logo-subtitle {
+            font-size: 0.75rem;
+            color: var(--medium-gray);
+            font-weight: 400;
+            display: block;
+            margin-top: 2px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        nav a {
+            color: var(--text-dark);
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            color: var(--primary-purple);
+        }
+
+        .nav-cta {
+            background: var(--primary-purple);
+            color: var(--white);
+            padding: 0.7rem 1.5rem;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .nav-cta:hover {
+            background: var(--dark-purple);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 80px;
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, var(--primary-purple) 0%, var(--dark-purple) 100%);
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            top: -300px;
+            right: -300px;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            font-weight: 700;
+            margin-bottom: 1.2rem;
+            line-height: 1.2;
+            letter-spacing: -1px;
+        }
+
+        .hero-tagline {
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+            font-weight: 500;
+            opacity: 0.95;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            margin-bottom: 2.5rem;
+            max-width: 700px;
+            line-height: 1.6;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 3rem;
+            margin-bottom: 2.5rem;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.85;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-family: inherit;
+        }
+
+        .btn-white {
+            background: var(--white);
+            color: var(--primary-purple);
+        }
+
+        .btn-white:hover {
+            background: var(--off-white);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--primary-purple);
+        }
+
+        .btn-primary {
+            background: var(--primary-purple);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: var(--dark-purple);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(108, 59, 173, 0.3);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        section {
+            padding: 5rem 2rem;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 4rem;
+        }
+
+        .section-label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--primary-purple);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 0.8rem;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+            letter-spacing: -0.5px;
+        }
+
+        .section-description {
+            font-size: 1.1rem;
+            color: var(--medium-gray);
+            line-height: 1.7;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            transition: all 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-purple);
+        }
+
+        .service-number {
+            display: inline-block;
+            width: 50px;
+            height: 50px;
+            background: var(--primary-purple);
+            color: var(--white);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+            font-weight: 600;
+        }
+
+        .service-card p {
+            color: var(--medium-gray);
+            line-height: 1.7;
+        }
+
+        /* Products Section */
+        #products {
+            background: var(--off-white);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            transition: all 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-purple);
+        }
+
+        .product-icon {
+            width: 100%;
+            height: 180px;
+            background: linear-gradient(135deg, var(--light-purple), var(--primary-purple));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 3.5rem;
+            font-weight: 300;
+        }
+
+        .product-info {
+            padding: 2rem;
+        }
+
+        .product-info h3 {
+            color: var(--text-dark);
+            margin-bottom: 0.8rem;
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+
+        .product-info p {
+            color: var(--medium-gray);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            color: var(--text-dark);
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+            font-weight: 600;
+        }
+
+        .about-text p {
+            color: var(--medium-gray);
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: start;
+            gap: 1rem;
+        }
+
+        .feature-check {
+            width: 24px;
+            height: 24px;
+            background: var(--primary-purple);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .feature-text {
+            color: var(--text-dark);
+            font-weight: 500;
+        }
+
+        .about-image {
+            background: linear-gradient(135deg, var(--light-purple), var(--primary-purple));
+            padding: 3rem;
+            border-radius: 12px;
+            text-align: center;
+            color: var(--white);
+        }
+
+        .about-image-content {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 3rem;
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+        }
+
+        .about-image h4 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .about-image p {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        /* Contact Section */
+        #contact {
+            background: var(--off-white);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 3rem;
+        }
+
+        .contact-info {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            height: fit-content;
+        }
+
+        .contact-item {
+            padding: 1.5rem 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .contact-item:last-child {
+            border-bottom: none;
+        }
+
+        .contact-label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--medium-gray);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-value {
+            color: var(--text-dark);
+            font-size: 1.05rem;
+            font-weight: 500;
+        }
+
+        .contact-value a {
+            color: var(--text-dark);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .contact-value a:hover {
+            color: var(--primary-purple);
+        }
+
+        .contact-form {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.6rem;
+            color: var(--text-dark);
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.9rem 1rem;
+            background: var(--off-white);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            color: var(--text-dark);
+            font-family: inherit;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-purple);
+            background: var(--white);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 130px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--text-dark);
+            color: var(--white);
+            padding: 3rem 2rem 1.5rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: 3rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .footer-section h3 {
+            color: var(--white);
+            margin-bottom: 1.2rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.7rem;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .footer-section a:hover {
+            color: var(--white);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            cursor: pointer;
+            transition: all 0.3s;
+            z-index: 999;
+            text-decoration: none;
+            font-size: 1.8rem;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .about-content,
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .about-features {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero-tagline {
+                font-size: 1.1rem;
+            }
+
+            .hero-stats {
+                gap: 2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" style="margin-right: 10px; vertical-align: middle;">
+                    <defs>
+                        <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#6C3BAD;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#4A2772;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="40" height="40" rx="8" fill="url(#logoGrad)"/>
+                    <rect x="8" y="10" width="24" height="16" fill="white" rx="1"/>
+                    <rect x="10" y="12" width="20" height="12" fill="#6C3BAD" rx="0.5"/>
+                    <text x="20" y="21" font-size="8" font-weight="bold" fill="white" text-anchor="middle">SV</text>
+                    <rect x="16" y="26" width="8" height="4" fill="white"/>
+                    <rect x="12" y="30" width="16" height="2" fill="white"/>
+                </svg>
+                <span style="display: inline-block; vertical-align: middle;">
+                    SRI VINAYAGA COMPUTERS
+                    <span class="logo-subtitle">Professional IT Solutions</span>
+                </span>
+            </div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact" class="nav-cta">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Professional Computer Sales & Service Solutions</h1>
+            <p class="hero-tagline">Trusted IT Partner in Perambalur</p>
+            <p class="hero-description">Comprehensive computer, laptop, and printer solutions with expert repair services, genuine parts, and reliable customer support. Located at Palakarai New Bus Stand Road.</p>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">5000+</div>
+                    <div class="stat-label">Satisfied Clients</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Genuine Parts</div>
+                </div>
+            </div>
+
+            <div class="cta-buttons">
+                <a href="https://wa.me/919655476014?text=Hello,%20I%20need%20IT%20support" class="btn btn-white" target="_blank">
+                    Contact on WhatsApp
+                </a>
+                <a href="tel:9655476014" class="btn btn-outline">Call Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Our Products</div>
+                <h2 class="section-title">Premium Technology Solutions</h2>
+                <p class="section-description">Authorized dealer of leading brands with competitive pricing and comprehensive warranty support</p>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-icon">
+                        <svg width="80" height="80" viewBox="0 0 80 80">
+                            <rect x="15" y="20" width="50" height="35" rx="2" fill="white" opacity="0.9"/>
+                            <rect x="17" y="22" width="46" height="30" fill="#6C3BAD"/>
+                            <rect x="10" y="55" width="60" height="4" rx="1" fill="white" opacity="0.9"/>
+                            <circle cx="40" cy="57" r="1" fill="#6C3BAD"/>
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3>Laptops</h3>
+                        <p>Latest models from Dell, HP, Lenovo, Acer, and ASUS with full warranty and after-sales support.</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-icon">
+                        <svg width="80" height="80" viewBox="0 0 80 80">
+                            <rect x="20" y="15" width="40" height="30" rx="2" fill="white" opacity="0.9"/>
+                            <rect x="22" y="17" width="36" height="26" fill="#6C3BAD"/>
+                            <rect x="35" y="45" width="10" height="8" fill="white" opacity="0.9"/>
+                            <rect x="25" y="53" width="30" height="3" rx="1" fill="white" opacity="0.9"/>
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3>Desktop Computers</h3>
+                        <p>Custom-built and branded desktops for business, home office, and specialized computing needs.</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-icon">
+                        <svg width="80" height="80" viewBox="0 0 80 80">
+                            <rect x="25" y="20" width="30" height="8" fill="white" opacity="0.9"/>
+                            <rect x="20" y="28" width="40" height="20" rx="2" fill="white" opacity="0.9"/>
+                            <rect x="22" y="30" width="36" height="10" fill="#6C3BAD"/>
+                            <circle cx="28" cy="44" r="2" fill="#6C3BAD"/>
+                            <rect x="25" y="48" width="30" height="12" fill="white" opacity="0.9"/>
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3>Printers & Scanners</h3>
+                        <p>Complete range of inkjet, laser, and multifunction printers from Canon, HP, Epson, and Brother.</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-icon">
+                        <svg width="80" height="80" viewBox="0 0 80 80">
+                            <rect x="20" y="25" width="25" height="18" rx="2" fill="white" opacity="0.9"/>
+                            <rect x="22" y="28" width="7" height="7" fill="#6C3BAD"/>
+                            <rect x="30" y="28" width="7" height="7" fill="#6C3BAD"/>
+                            <rect x="38" y="28" width="7" height="7" fill="#6C3BAD"/>
+                            <ellipse cx="55" cy="40" rx="8" ry="10" fill="white" opacity="0.9"/>
+                            <ellipse cx="55" cy="40" rx="5" ry="7" fill="#6C3BAD"/>
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3>Accessories & Peripherals</h3>
+                        <p>Professional keyboards, mice, monitors, webcams, headsets, and all computer accessories.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Our Services</div>
+                <h2 class="section-title">Comprehensive IT Support</h2>
+                <p class="section-description">Expert technical services with quick turnaround times and competitive pricing</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-number">01</div>
+                    <h3>Hardware Repair & Maintenance</h3>
+                    <p>Professional diagnosis and repair for laptops, desktops, and peripherals. Motherboard repair, screen replacement, keyboard fixes, and component upgrades with genuine parts.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-number">02</div>
+                    <h3>Software Solutions</h3>
+                    <p>Operating system installation and upgrades, software setup, driver updates, virus removal, and complete system optimization for peak performance.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-number">03</div>
+                    <h3>Printer Services</h3>
+                    <p>Complete printer repair and maintenance for all brands. Cartridge refilling, printhead cleaning, paper jam resolution, and connectivity troubleshooting.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-number">04</div>
+                    <h3>On-Site Support</h3>
+                    <p>Convenient doorstep service for repairs, installations, and technical support. Available for both residential and commercial clients throughout Perambalur.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-number">05</div>
+                    <h3>Genuine Spare Parts</h3>
+                    <p>Authentic replacement parts and components for all major brands. RAM, hard drives, SSDs, batteries, adapters, and specialized components in stock.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-number">06</div>
+                    <h3>Data Recovery & Backup</h3>
+                    <p>Professional data recovery from failed hard drives, SSDs, and storage devices. Secure backup solutions and data migration services.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" style="background: var(--off-white);">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Our Workspace</div>
+                <h2 class="section-title">Professional Service Center</h2>
+                <p class="section-description">State-of-the-art facilities with experienced technicians</p>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <!-- Service Center -->
+                <div style="background: white; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color); transition: all 0.3s;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 12px 30px rgba(0,0,0,0.1)'; this.style.borderColor='var(--primary-purple)'" onmouseout="this.style.transform=''; this.style.boxShadow=''; this.style.borderColor='var(--border-color)'">
+                    <div style="height: 250px; background: linear-gradient(135deg, var(--light-purple), var(--primary-purple)); display: flex; align-items: center; justify-content: center; padding: 2rem;">
+                        <svg width="120" height="120" viewBox="0 0 120 120">
+                            <rect x="20" y="30" width="80" height="50" rx="4" fill="white" opacity="0.9"/>
+                            <rect x="25" y="35" width="70" height="40" fill="#6C3BAD"/>
+                            <circle cx="35" cy="45" r="3" fill="white"/>
+                            <circle cx="45" cy="45" r="3" fill="white"/>
+                            <circle cx="55" cy="45" r="3" fill="white"/>
+                            <rect x="35" y="55" width="50" height="2" fill="white" opacity="0.7"/>
+                            <rect x="35" y="60" width="40" height="2" fill="white" opacity="0.7"/>
+                            <rect x="35" y="65" width="45" height="2" fill="white" opacity="0.7"/>
+                            <rect x="45" y="80" width="30" height="8" fill="white" opacity="0.9"/>
+                            <rect x="30" y="88" width="60" height="4" rx="2" fill="white" opacity="0.9"/>
+                        </svg>
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: var(--text-dark); margin-bottom: 0.5rem; font-size: 1.2rem; font-weight: 600;">Service Center</h3>
+                        <p style="color: var(--medium-gray); font-size: 0.95rem;">Modern repair facility with advanced diagnostic tools</p>
+                    </div>
+                </div>
+
+                <!-- Laptop Repair -->
+                <div style="background: white; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color); transition: all 0.3s;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 12px 30px rgba(0,0,0,0.1)'; this.style.borderColor='var(--primary-purple)'" onmouseout="this.style.transform=''; this.style.boxShadow=''; this.style.borderColor='var(--border-color)'">
+                    <div style="height: 250px; background: linear-gradient(135deg, var(--light-purple), var(--primary-purple)); display: flex; align-items: center; justify-content: center; padding: 2rem;">
+                        <svg width="120" height="120" viewBox="0 0 120 120">
+                            <rect x="25" y="35" width="70" height="45" rx="3" fill="white" opacity="0.9"/>
+                            <rect x="28" y="38" width="64" height="38" fill="#6C3BAD"/>
+                            <rect x="15" y="80" width="90" height="6" rx="2" fill="white" opacity="0.9"/>
+                            <circle cx="60" cy="83" r="1.5" fill="#6C3BAD"/>
+                            <path d="M 40 50 L 50 60 L 70 45" stroke="white" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: var(--text-dark); margin-bottom: 0.5rem; font-size: 1.2rem; font-weight: 600;">Laptop Repair</h3>
+                        <p style="color: var(--medium-gray); font-size: 0.95rem;">Expert diagnosis and repair services</p>
+                    </div>
+                </div>
+
+                <!-- Hardware Components -->
+                <div style="background: white; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color); transition: all 0.3s;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 12px 30px rgba(0,0,0,0.1)'; this.style.borderColor='var(--primary-purple)'" onmouseout="this.style.transform=''; this.style.boxShadow=''; this.style.borderColor='var(--border-color)'">
+                    <div style="height: 250px; background: linear-gradient(135deg, var(--light-purple), var(--primary-purple)); display: flex; align-items: center; justify-content: center; padding: 2rem;">
+                        <svg width="120" height="120" viewBox="0 0 120 120">
+                            <rect x="30" y="35" width="60" height="50" rx="3" fill="white" opacity="0.9"/>
+                            <rect x="35" y="40" width="20" height="20" fill="#6C3BAD"/>
+                            <rect x="35" y="62" width="20" height="4" fill="#6C3BAD"/>
+                            <rect x="65" y="40" width="20" height="20" fill="#6C3BAD"/>
+                            <rect x="65" y="62" width="20" height="4" fill="#6C3BAD"/>
+                            <rect x="50" y="70" width="20" height="10" rx="1" fill="#6C3BAD"/>
+                        </svg>
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: var(--text-dark); margin-bottom: 0.5rem; font-size: 1.2rem; font-weight: 600;">Hardware Components</h3>
+                        <p style="color: var(--medium-gray); font-size: 0.95rem;">Genuine spare parts and components</p>
+                    </div>
+                </div>
+
+                <!-- Software Services -->
+                <div style="background: white; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color); transition: all 0.3s;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 12px 30px rgba(0,0,0,0.1)'; this.style.borderColor='var(--primary-purple)'" onmouseout="this.style.transform=''; this.style.boxShadow=''; this.style.borderColor='var(--border-color)'">
+                    <div style="height: 250px; background: linear-gradient(135deg, var(--light-purple), var(--primary-purple)); display: flex; align-items: center; justify-content: center; padding: 2rem;">
+                        <svg width="120" height="120" viewBox="0 0 120 120">
+                            <rect x="30" y="25" width="60" height="70" rx="3" fill="white" opacity="0.9"/>
+                            <rect x="40" y="35" width="15" height="3" rx="1" fill="#6C3BAD"/>
+                            <rect x="40" y="42" width="20" height="3" rx="1" fill="#6C3BAD"/>
+                            <rect x="40" y="49" width="25" height="3" rx="1" fill="#6C3BAD"/>
+                            <rect x="40" y="56" width="30" height="3" rx="1" fill="#6C3BAD"/>
+                            <rect x="40" y="63" width="15" height="3" rx="1" fill="#6C3BAD"/>
+                            <rect x="40" y="70" width="25" height="3" rx="1" fill="#6C3BAD"/>
+                            <rect x="40" y="77" width="20" height="3" rx="1" fill="#6C3BAD"/>
+                        </svg>
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: var(--text-dark); margin-bottom: 0.5rem; font-size: 1.2rem; font-weight: 600;">Software Installation</h3>
+                        <p style="color: var(--medium-gray); font-size: 0.95rem;">Complete software solutions and updates</p>
+                    </div>
+                </div>
+
+                <!-- Printer Services -->
+                <div style="background: white; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color); transition: all 0.3s;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 12px 30px rgba(0,0,0,0.1)'; this.style.borderColor='var(--primary-purple)'" onmouseout="this.style.transform=''; this.style.boxShadow=''; this.style.borderColor='var(--border-color)'">
+                    <div style="height: 250px; background: linear-gradient(135deg, var(--light-purple), var(--primary-purple)); display: flex; align-items: center; justify-content: center; padding: 2rem;">
+                        <svg width="120" height="120" viewBox="0 0 120 120">
+                            <rect x="35" y="30" width="50" height="12" fill="white" opacity="0.9"/>
+                            <rect x="28" y="42" width="64" height="30" rx="3" fill="white" opacity="0.9"/>
+                            <rect x="32" y="48" width="56" height="15" fill="#6C3BAD"/>
+                            <circle cx="38" y="66" r="3" fill="#6C3BAD"/>
+                            <circle cx="82" cy="66" r="3" fill="#6C3BAD"/>
+                            <rect x="35" y="72" width="50" height="18" fill="white" opacity="0.9"/>
+                            <rect x="38" y="76" width="44" height="2" fill="#6C3BAD" opacity="0.5"/>
+                            <rect x="38" y="80" width="44" height="2" fill="#6C3BAD" opacity="0.5"/>
+                            <rect x="38" y="84" width="30" height="2" fill="#6C3BAD" opacity="0.5"/>
+                        </svg>
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: var(--text-dark); margin-bottom: 0.5rem; font-size: 1.2rem; font-weight: 600;">Printer Maintenance</h3>
+                        <p style="color: var(--medium-gray); font-size: 0.95rem;">Comprehensive printer repair and service</p>
+                    </div>
+                </div>
+
+                <!-- Customer Support -->
+                <div style="background: white; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color); transition: all 0.3s;" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 12px 30px rgba(0,0,0,0.1)'; this.style.borderColor='var(--primary-purple)'" onmouseout="this.style.transform=''; this.style.boxShadow=''; this.style.borderColor='var(--border-color)'">
+                    <div style="height: 250px; background: linear-gradient(135deg, var(--light-purple), var(--primary-purple)); display: flex; align-items: center; justify-content: center; padding: 2rem;">
+                        <svg width="120" height="120" viewBox="0 0 120 120">
+                            <circle cx="60" cy="45" r="15" fill="white" opacity="0.9"/>
+                            <circle cx="60" cy="45" r="10" fill="#6C3BAD"/>
+                            <path d="M 40 65 Q 40 80 60 80 Q 80 80 80 65" fill="white" opacity="0.9"/>
+                            <rect x="45" y="70" width="30" height="15" rx="2" fill="#6C3BAD"/>
+                            <path d="M 70 50 Q 75 48 80 50 L 80 60 Q 75 58 70 60 Z" fill="white" opacity="0.9"/>
+                        </svg>
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: var(--text-dark); margin-bottom: 0.5rem; font-size: 1.2rem; font-weight: 600;">Customer Support</h3>
+                        <p style="color: var(--medium-gray); font-size: 0.95rem;">Dedicated technical assistance team</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">About Us</div>
+                <h2 class="section-title">Your Trusted IT Solutions Partner</h2>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Sri Vinayaga Computer Sales and Service</h3>
+                    <p>Located at Palakarai New Bus Stand Road in Perambalur, we are a leading provider of comprehensive IT solutions. Our commitment to excellence has made us the preferred choice for computer sales, repairs, and technical support in the region.</p>
+                    <p>With extensive technical expertise and a customer-first approach, we deliver reliable, cost-effective solutions for both individual and business clients. Our team of certified technicians ensures quality service and lasting results.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-check">✓</div>
+                            <div class="feature-text">Certified Technicians</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-check">✓</div>
+                            <div class="feature-text">Genuine Products</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-check">✓</div>
+                            <div class="feature-text">Competitive Pricing</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-check">✓</div>
+                            <div class="feature-text">Fast Turnaround</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-check">✓</div>
+                            <div class="feature-text">On-Site Services</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-check">✓</div>
+                            <div class="feature-text">Warranty Support</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-image-content">
+                        <h4>Professional Excellence</h4>
+                        <p>Delivering reliable IT solutions with integrity, technical expertise, and exceptional customer service since our establishment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Get In Touch</div>
+                <h2 class="section-title">Contact Our Team</h2>
+                <p class="section-description">Reach out for sales inquiries, service requests, or technical support</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-label">Address</div>
+                        <div class="contact-value">
+                            Palakarai New Bus Stand Road,<br>
+                            Perambalur, Tamil Nadu
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-label">Phone</div>
+                        <div class="contact-value">
+                            <a href="tel:9655476014">+91 96554 76014</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-label">Email</div>
+                        <div class="contact-value">
+                            <a href="/cdn-cgi/l/email-protection#5c2f2e352a35323d253d3b3d3f33312c2928392e6b6b681c3b313d3530723f3331"><span class="__cf_email__" data-cfemail="d7a4a5bea1beb9b6aeb6b0b6b4b8baa7a2a3b2a5e0e0e397b0bab6bebbf9b4b8ba">[email&#160;protected]</span></a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-label">Business Hours</div>
+                        <div class="contact-value">
+                            Monday - Saturday: 9:00 AM - 8:00 PM<br>
+                            Sunday: Closed (Weekly Leave)
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Sri Vinayaga Computers</h3>
+                <p>Professional IT solutions provider in Perambalur offering quality computer sales, expert repair services, and comprehensive technical support.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#products">Products</a>
+                <a href="#services">Services</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>Services</h3>
+                <a href="#services">Hardware Repair</a>
+                <a href="#services">Software Installation</a>
+                <a href="#services">Printer Services</a>
+                <a href="#services">Data Recovery</a>
+                <a href="#services">On-Site Support</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact Information</h3>
+                <p>Palakarai New Bus Stand Road<br>Perambalur, Tamil Nadu</p>
+                <p>Phone: +91 96554 76014</p>
+                <p>Email: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="4231302b342b2c233b232523212d2f323736273075757602252f232b2e6c212d2f">[email&#160;protected]</a></p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sri Vinayaga Computer Sales and Service. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/919655476014?text=Hello,%20I%20need%20IT%20support" class="whatsapp-float" target="_blank">
+        &#10148;
+    </a>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            const name = formData.get('name');
+            const phone = formDat
